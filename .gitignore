@@ -1,0 +1,53 @@
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Keep example env
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Build folders
+
+dist/
+build/
+.expo/
+.web-build/
+
+
+# React Native / Expo
+.expo-shared/
+*.expo
+android/
+ios/
+
+# Cache
+
+.cache/
+*.cache
+
+
+# IDE / Editor
+
+.vscode/
+.idea/
+*.swp
+
+
+README.md
